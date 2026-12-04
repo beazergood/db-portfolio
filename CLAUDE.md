@@ -50,7 +50,7 @@ Slash commands available: `/wiki-update`, `/wiki-query`, `/wiki-ingest`, `/wiki-
 
 ## Build & Deploy
 
-No build step required. The `/static/` directory can be served from any static host. Currently the production site still runs the legacy Next.js version on Vercel.
+No build step required. Vercel serves `/static/` directly (see `vercel.json`); merging to `main` deploys production.
 
 ## Key Commands
 

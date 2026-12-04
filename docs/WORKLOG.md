@@ -14,6 +14,8 @@
   developing up from white on load (overlay opacity, not a filter, so phones stay smooth).
   Hold/hover shows `images/coast-colour.jpg`. Contents on the zone scale (II to VIII swatches).
   Answers as a spec sheet above 900px. System font stack, monochrome only.
+- Print recipe (run in `static/images/`, source is the colour photo):
+  `ffmpeg -i coast-colour.jpg -vf "colorchannelmixer=rr=1.05:rg=0.25:rb=-0.3:gr=1.05:gg=0.25:gb=-0.3:br=1.05:bg=0.25:bb=-0.3,curves=all='0/0.02 0.12/0.1 0.3/0.3 0.55/0.55 0.82/0.9 1/1',vignette=angle=PI/5,noise=alls=5:allf=u,format=gray" -q:v 3 coast-silver.jpg`
 
 ### 2026-12-04 — plain edition replaces the chat hero
 
