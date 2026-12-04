@@ -7,6 +7,15 @@
 
 ## Current Status (2026-04-28)
 
+### 2026-12-04 — built + lead prompts, cross-link to beazer.software
+
+- Two new answers: `built` (links to the Nightjar, Footfall, Working Tree and dosh write-ups on
+  beazer.software) and `lead` (the platform lead role, described by kind). Brand rule on "don't ask
+  questions that can't be answered honestly" now satisfied: there is public work to show.
+- `work` and `tools` refreshed for Apple apps and Pi devices. No AI mentions, no client names, no
+  health work (decision 2026-12-04: AI appears on beazer.software inside products only).
+- Started `docs/updates/` per the global release-notes rule.
+
 ### What's Built & Working
 
 | Feature | Status | Notes |
