@@ -12,7 +12,7 @@ tags: [Copy, Questions]
 
 Two questions join the list: "Can I see something you've built?" and "Where do you fit in a team?". The first links to
 four write-ups on beazer.software (Nightjar, Footfall, Working Tree and dosh). The second
-describes three and a half years as a senior engineer on a family of more than thirty internal
+describes three and a half years as a senior systems engineer on a family of more than thirty internal
 applications. The "What kind of work?" answer now includes native iPhone and Mac apps and small
 devices, and "What are you working with?" adds Swift, SwiftUI, Python and Raspberry
 Pi. The footer links to beazer.software.
