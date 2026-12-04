@@ -7,6 +7,14 @@
 
 ## Current Status (2026-04-28)
 
+### 2026-12-04 — "Apple meets Ansel Adams"
+
+- Dave wanted the plain page to have some magic. Black hero with the coast photo printed through a
+  simulated red filter (ffmpeg channel mix + curves + vignette + grain: `images/coast-silver.jpg`),
+  developing up from white on load (overlay opacity, not a filter, so phones stay smooth).
+  Hold/hover shows `images/coast-colour.jpg`. Contents on the zone scale (II to VIII swatches).
+  Answers as a spec sheet above 900px. System font stack, monochrome only.
+
 ### 2026-12-04 — plain edition replaces the chat hero
 
 - Dave's call: the chat surface had dated (reads as a fake chatbot now everything has one) and hid

@@ -6,31 +6,41 @@
 <meta name="color-scheme" content="light dark">
 <title>Dave Beazer</title>
 <meta name="description" content="Dave Beazer, contract software engineer. Web platforms, native Apple apps and small devices.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23000' text-anchor='middle'%3EDB%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=8">
+<meta name="theme-color" content="#000">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='21.5' font-family='-apple-system,Helvetica,sans-serif' font-size='13' font-weight='600' fill='%23fff' text-anchor='middle'%3EDB%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/coast-silver.jpg">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 
-<header>
-  <h1>Dave Beazer</h1>
-  <p>Contract software engineer, based in the UK.</p>
-  <p>Email <a href="mailto:hi@davebeazer.dev">hi@davebeazer.dev</a>. The work is written up at <a href="https://beazer.software">beazer.software</a>.</p>
-  <p>Available from <span data-live="quarter">Q1 2027</span>. No middlemen.</p>
+<header class="hero">
+  <div class="hero-text">
+    <h1>Dave Beazer</h1>
+    <p class="role">Contract software engineer, based in the UK.</p>
+    <p class="links"><a href="mailto:hi@davebeazer.dev">hi@davebeazer.dev</a><span aria-hidden="true">·</span><a href="https://beazer.software">The work, at beazer.software</a><span aria-hidden="true">·</span><span>Available from <span data-live="quarter">Q1 2027</span></span></p>
+  </div>
+  <figure class="print">
+    <div class="plate" tabindex="0" aria-describedby="plate-cap">
+      <img class="colour" src="images/coast-colour.jpg" alt="" width="1440" height="787" loading="lazy" decoding="async">
+      <img class="silver" src="images/coast-silver.jpg" alt="A lone figure on a grassy dune above the sea at dusk, a lighthouse on the horizon, in black and white" width="1440" height="787" fetchpriority="high">
+    </div>
+    <figcaption id="plate-cap"><span>Coastline at dusk. Red filter, silver print.</span><span class="hint">Press and hold to see it in colour.</span></figcaption>
+  </figure>
 </header>
 
-<nav aria-label="Contents">
+<nav class="zones" aria-label="Contents">
   <ul>
-    <li><a href="#work">What kind of work do you do?</a></li>
-    <li><a href="#built">Can I see something you've built?</a></li>
-    <li><a href="#lead">Have you led a team?</a></li>
-    <li><a href="#approach">What does a first week look like?</a></li>
-    <li><a href="#care">What do you care about?</a></li>
-    <li><a href="#why">Why hire a contractor?</a></li>
-    <li><a href="#tools">What are you working with?</a></li>
+    <li style="--z:0"><a href="#work"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">II</span>What kind of work do you do?</a></li>
+    <li style="--z:1"><a href="#built"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">III</span>Can I see something you've built?</a></li>
+    <li style="--z:2"><a href="#lead"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">IV</span>Have you led a team?</a></li>
+    <li style="--z:3"><a href="#approach"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">V</span>What does a first week look like?</a></li>
+    <li style="--z:4"><a href="#care"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">VI</span>What do you care about?</a></li>
+    <li style="--z:5"><a href="#why"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">VII</span>Why hire a contractor?</a></li>
+    <li style="--z:6"><a href="#tools"><span class="swatch" aria-hidden="true"></span><span class="zone" aria-hidden="true">VIII</span>What are you working with?</a></li>
   </ul>
 </nav>
 
-<main>
+<main class="answers">
   <section id="work">
     <h2>What kind of work do you do?</h2>
     <p>I build things on the web, native apps for iPhone and Mac, and lately small devices that see and count. End to end: frontend, API, and infrastructure when it matters. Recent work has spanned platforms that run across whole organisations, design systems other teams build on, and tools for working with photo and video at scale. The thread running through it is making complex domains simple to use.</p>
@@ -83,17 +93,28 @@
 
 <footer>
   <p><a href="mailto:hi@davebeazer.dev">hi@davebeazer.dev</a> &middot; <a href="https://beazer.software">beazer.software</a></p>
-  <p>One page. No cookies, no tracking, no framework. Last updated 4 December 2026.</p>
+  <p>One page. No cookies, no tracking, no framework. The photograph is mine, printed the way Ansel Adams would have: through a red filter. Last updated 4 December 2026.</p>
 </footer>
 
 <script>
-  // Keep "Available from" pointing at the next calendar quarter.
-  (function () {
-    var d = new Date(), q = Math.floor(d.getMonth() / 3) + 1;
-    var label = q === 4 ? 'Q1 ' + (d.getFullYear() + 1) : 'Q' + (q + 1) + ' ' + d.getFullYear();
-    var el = document.querySelector('[data-live="quarter"]');
+  {
+    // Keep "Available from" pointing at the next calendar quarter.
+    const d = new Date(), q = Math.floor(d.getMonth() / 3) + 1;
+    const label = q === 4 ? 'Q1 ' + (d.getFullYear() + 1) : 'Q' + (q + 1) + ' ' + d.getFullYear();
+    const el = document.querySelector('[data-live="quarter"]');
     if (el) el.textContent = label;
-  })();
+
+    // Hold the print to see the scene before the filter (touch, and the keyboard's space bar).
+    const plate = document.querySelector('.plate');
+    if (plate) {
+      const on = () => plate.classList.add('held'), off = () => plate.classList.remove('held');
+      plate.addEventListener('touchstart', on, { passive: true });
+      ['touchend', 'touchcancel'].forEach((t) => plate.addEventListener(t, off));
+      plate.addEventListener('keydown', (e) => { if (e.key === ' ') { e.preventDefault(); on(); } });
+      plate.addEventListener('keyup', (e) => { if (e.key === ' ') off(); });
+      plate.addEventListener('contextmenu', (e) => e.preventDefault());
+    }
+  }
 </script>
 </body>
 </html>

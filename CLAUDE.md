@@ -8,35 +8,27 @@ Personal portfolio site for Dave Beazer — a contract software engineer. The si
 
 The project is mid-migration from Next.js + Strapi CMS to a **static no-framework site** (plain HTML, CSS, vanilla JS).
 
-- **`/static/`** — the live site: one plain page (since 2026-12-04, replacing the chat hero)
+- **`/static/`** — the live site: one page (since 2026-12-04, replacing the chat hero)
   - `index.html` — every answer on one page, semantic HTML, works without JavaScript
-  - `styles.css` — system serif, browser-style links, light/dark from the OS; no fonts or scripts load from elsewhere
-  - One inline script keeps the "Available from" quarter current. Keep it that small.
+  - `styles.css` — monochrome, system font, light/dark from the OS; no fonts or scripts load from elsewhere
+  - One inline script: the "Available from" quarter and press-and-hold on the photo. Keep it that small.
 - **`/src/`** — legacy Next.js site (kept for reference, will be removed)
 - **`/dwjb-api/`** — legacy Strapi CMS backend (no longer needed)
 - **`/public/`** — shared assets (images, SVGs) used by both old and new sites
 
 ## Design System
 
-The site uses a specific color palette — always use these values via CSS custom properties:
+Since 2026-12-04 the site is "Apple meets Ansel Adams": one page, strictly monochrome.
 
-- **Purple**: `#C285D3` (accent), `#642975` (dark/text)
-- **Mint green**: `#C2F0CC` (buttons, borders), `#6FDC87` (dark)
-- **Melon/coral**: `#FDB6B8` (decorative underlines, wave accents)
-- **Ice**: `#E6F4F1` (tinted section backgrounds)
-- **Text**: `#2B2B2B` (primary), `#8F91A8` (secondary)
-- **Background**: `#FFFFFF` (white)
-
-**Fonts**: Paytone One (headings), Inter (body)
-
-**Do NOT** use dark theme or switch to a different color palette without explicit approval.
-
-## Styling / Theming
-
-- Always use CSS custom properties (defined in `:root` in styles.css) instead of hardcoded color values
-- Cards use mint green borders (`--color-border: #C2F0CC`) with purple hover states
-- Skill tags/pills use light purple background tint
-- The hero uses a full-width wave-masked image from the production site's SVG wave pattern
+- **Colour:** none. Black hero always; the page below is white, or black in dark mode (follows the OS).
+  The old purple/mint/melon palette and Paytone One are retired.
+- **Type:** the device's system face (`-apple-system` / SF Pro first). No web fonts; nothing loads
+  from another host. Keep it that way: the footer promises it.
+- **The print:** `images/coast-silver.jpg` is made from `coast-colour.jpg` with ffmpeg (red-filter
+  channel mix, S-curve, vignette, grain). The command is in `docs/WORKLOG.md` (2026-12-04). It
+  develops up from white on load; hold or hover shows the colour original.
+- **Zone scale:** the contents list uses grey swatches stepping from Zone II to Zone VIII.
+- Motion: one effect only (the develop), off under prefers-reduced-motion.
 
 ## Content Guidelines
 
