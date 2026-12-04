@@ -2,7 +2,7 @@
 title: Two new questions, and the work now has a home
 date: 2026-12-04
 version: website 2026-12-04
-summary: You can now ask to see something Dave has built and whether he has led a team, and the answers link to full write-ups on beazer.software.
+summary: You can now ask to see something Dave has built and where he fits in a team, and the answers link to full write-ups on beazer.software.
 where: The list of questions, and the footer
 try: /#built
 tags: [Copy, Questions]
@@ -10,9 +10,9 @@ tags: [Copy, Questions]
 
 ## What changed
 
-Two questions join the list: "Can I see something you've built?" and "Have you led a team?". The first links to
+Two questions join the list: "Can I see something you've built?" and "Where do you fit in a team?". The first links to
 four write-ups on beazer.software (Nightjar, Footfall, Working Tree and dosh). The second
-describes three and a half years as platform lead on a family of more than thirty internal
+describes three and a half years as a senior engineer on a family of more than thirty internal
 applications. The "What kind of work?" answer now includes native iPhone and Mac apps and small
 devices, and "What are you working with?" adds Swift, SwiftUI, Python and Raspberry
 Pi. The footer links to beazer.software.
@@ -30,5 +30,5 @@ The answers are written in advance, as before. Nothing is recorded.
 
 - "Can I see something you've built?": four linked projects, each opening its write-up on
   beazer.software.
-- "Have you led a team?": two short paragraphs.
+- "Where do you fit in a team?": two short paragraphs.
 - Footer: the beazer.software link.
