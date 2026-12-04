@@ -1,215 +1,99 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <!-- Single theme-color, kept in sync with the active theme by script.js
-       so iOS Safari's URL bar matches what's on screen rather than the OS pref. -->
-  <meta name="theme-color" content="#0F0A14">
-  <title>Dave Beazer</title>
-  <meta name="description" content="Dave Beazer — software contractor. Ask, don't scroll.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F0A14'/%3E%3Ctext x='16' y='22' font-family='Inter,system-ui,sans-serif' font-size='14' font-weight='700' fill='%23C285D3' text-anchor='middle'%3EDB%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Paytone+One&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
-
-  <!-- Set theme before first paint to avoid FOUC. Default is dark; light is opt-in. -->
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem('db-theme');
-        document.documentElement.dataset.theme = saved || 'dark';
-      } catch (e) {}
-    })();
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Dave Beazer</title>
+<meta name="description" content="Dave Beazer, contract software engineer. Web platforms, native Apple apps and small devices.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23000' text-anchor='middle'%3EDB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
-  <a class="sr-only" href="#main">Skip to main content</a>
+<header>
+  <h1>Dave Beazer</h1>
+  <p>Contract software engineer, based in the UK.</p>
+  <p>Email <a href="mailto:hi@davebeazer.dev">hi@davebeazer.dev</a>. The work is written up at <a href="https://beazer.software">beazer.software</a>.</p>
+  <p>Available from <span data-live="quarter">Q1 2027</span>. No middlemen.</p>
+</header>
 
-  <header class="topbar">
-    <a class="brand" href="/" aria-label="Home">
-      <span class="brand__mark">DB</span>
-    </a>
-    <button class="theme-toggle" type="button" aria-label="Toggle light or dark theme" aria-pressed="false">
-      <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" fill="currentColor"/>
-      </svg>
-      <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="4" fill="currentColor"/>
-        <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="12" y1="2" x2="12" y2="5"/>
-          <line x1="12" y1="19" x2="12" y2="22"/>
-          <line x1="2" y1="12" x2="5" y2="12"/>
-          <line x1="19" y1="12" x2="22" y2="12"/>
-          <line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/>
-          <line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/>
-          <line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/>
-          <line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/>
-        </g>
-      </svg>
-    </button>
-  </header>
+<nav aria-label="Contents">
+  <ul>
+    <li><a href="#work">What kind of work do you do?</a></li>
+    <li><a href="#built">Can I see something you've built?</a></li>
+    <li><a href="#lead">Have you led a team?</a></li>
+    <li><a href="#approach">What does a first week look like?</a></li>
+    <li><a href="#care">What do you care about?</a></li>
+    <li><a href="#why">Why hire a contractor?</a></li>
+    <li><a href="#tools">What are you working with?</a></li>
+  </ul>
+</nav>
 
-  <main id="main" class="main">
+<main>
+  <section id="work">
+    <h2>What kind of work do you do?</h2>
+    <p>I build things on the web, native apps for iPhone and Mac, and lately small devices that see and count. End to end: frontend, API, and infrastructure when it matters. Recent work has spanned platforms that run across whole organisations, design systems other teams build on, and tools for working with photo and video at scale. The thread running through it is making complex domains simple to use.</p>
+  </section>
 
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__wave" aria-hidden="true">
-        <svg class="hero__wave-svg" viewBox="0 0 1440 605" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <mask id="wave-mask">
-              <path d="M 0,111 C 96,130 288,207.2 480,206 C 672,204.8 768,117.8 960,105 C 1152,92.2 1344,134.6 1440,142 L1440 560 L0 560 Z" fill="rgba(194, 240, 204, 1)"/>
-              <path d="M 0,481 C 288,444.2 1152,333.8 1440,297 L1440 560 L0 560 Z" fill="rgba(194, 133, 211, 1)"/>
-            </mask>
-          </defs>
-          <image href="images/me-ont-coast.jpg" width="1440" height="605" preserveAspectRatio="xMidYMid slice" mask="url(#wave-mask)"/>
-        </svg>
-      </div>
-      <h1 class="hero__title" id="hero-title">
-        <span class="hero__name">Dave Beazer.</span>
-      </h1>
-      <p class="hero__role">Contract software engineer.</p>
-      <p class="hero__prompt" id="hero-prompt">What do you want to know?</p>
-    </section>
+  <section id="built">
+    <h2>Can I see something you've built?</h2>
+    <p>Most client work lives behind a login, so the things I can show are mostly my own. Each is written up properly on <a href="https://beazer.software/#work">beazer.software</a>.</p>
+    <ul>
+      <li><a href="https://beazer.software/work/nightjar">Nightjar</a>: a garden camera that names the animals passing through at night and sends each visit to your phone. Eleven days from first commit.</li>
+      <li><a href="https://beazer.software/work/footfall">Footfall</a>: a footpath counter that tells adults from children and never stores a picture of anyone. Seventeen days.</li>
+      <li><a href="https://beazer.software/work/working-tree">Working Tree</a>: Mac and iPhone apps that keep track of every codebase on every machine, and what each one needs.</li>
+      <li><a href="https://beazer.software/work/dosh">dosh</a>: a finance app for people running small UK companies. In daily use since the summer.</li>
+    </ul>
+  </section>
 
-    <section class="thread" id="thread" aria-live="polite" aria-label="Conversation"></section>
+  <section id="lead">
+    <h2>Have you led a team?</h2>
+    <p>Yes. For the last three and a half years I've been contractor and then platform lead on a family of more than thirty internal applications for a large sports organisation.</p>
+    <p>Most of that job was making thirty apps feel like one: shared pipelines, a UI library, one way of doing telemetry, and an upgrade playbook proved on one app before it went anywhere near the rest. The team is spread across Europe, so a lot of leading is reviewing carefully and leaving things clear for whoever picks them up next.</p>
+  </section>
 
-    <template id="entry-template">
-      <article class="entry">
-        <header class="entry__q">
-          <span class="entry__q-label">asked</span>
-          <span class="entry__q-text"></span>
-        </header>
-        <div class="entry__body"></div>
-        <footer class="entry__followups">
-          <p class="entry__followups-label">Or →</p>
-          <ul class="entry__followups-list"></ul>
-        </footer>
-      </article>
-    </template>
+  <section id="approach">
+    <h2>What does a first week look like?</h2>
+    <p>Trust gets built by the loop closing, not by the diagnosis. The goal in week one is to be useful fast, not to redesign everything from a position of confidence I haven't earned yet.</p>
+    <ol>
+      <li>Read the codebase. Don't touch it.</li>
+      <li>Talk to the team: what's working, what hurts, what's about to break.</li>
+      <li>Find one small thing and ship it by Friday.</li>
+    </ol>
+    <p>From week two: ship things that actually matter.</p>
+  </section>
 
-    <section class="prompts" id="prompts" aria-labelledby="prompts-title">
-      <h2 class="sr-only" id="prompts-title">Suggested prompts</h2>
-      <ul class="prompts__list">
-        <li><button class="prompt" type="button" data-q="work">What kind of work?</button></li>
-        <li><button class="prompt" type="button" data-q="built">Something you've built?</button></li>
-        <li><button class="prompt" type="button" data-q="lead">Led a team?</button></li>
-        <li><button class="prompt" type="button" data-q="available">Are you available?</button></li>
-        <li><button class="prompt" type="button" data-q="approach">First week?</button></li>
-        <li><button class="prompt" type="button" data-q="care">What do you care about?</button></li>
-        <li><button class="prompt" type="button" data-q="why">Why a contractor?</button></li>
-        <li><button class="prompt" type="button" data-q="tools">What are you working with?</button></li>
-      </ul>
-      <p class="prompts__complete" id="prompts-complete">
-        That's the lot. If anything resonated, <a href="mailto:hi@davebeazer.dev">drop me a line</a>.
-      </p>
-    </section>
+  <section id="care">
+    <h2>What do you care about?</h2>
+    <p>Software that doesn't get in the way of the people using it. Interfaces that feel right on a flaky phone with one bar of signal. Picking the boring tool when boring is correct, and recognising when it isn't. Teams that ship more than they polish.</p>
+  </section>
 
-    <form class="input-row" id="input-row" role="search" novalidate>
-      <label for="ask" class="sr-only">Ask something</label>
-      <span class="input-row__caret" aria-hidden="true">›</span>
-      <input
-        id="ask"
-        class="input-row__field"
-        type="text"
-        autocomplete="off"
-        spellcheck="false"
-        placeholder="type a question…"
-        maxlength="200">
-      <kbd class="input-row__kbd" aria-hidden="true" title="Press / to focus">/</kbd>
-      <button class="input-row__send" type="submit" aria-label="Send">
-        <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20">
-          <path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </button>
-    </form>
+  <section id="why">
+    <h2>Why hire a contractor?</h2>
+    <p>Often you shouldn't. If you've got the bandwidth to bring someone permanent on properly, do that. A contractor makes sense when you have a real piece of work, a real deadline, and need someone who can land in week one and ship in week two. That's the only honest pitch.</p>
+  </section>
 
-    <!--
-      No-JS fallback. All answers below, semantic and readable.
-      Hidden via class once JS hydrates the interactive layer.
-    -->
-    <section class="fallback" id="fallback" aria-label="All answers">
-      <article class="fallback__item" data-answer="work">
-        <h3>What kind of work do you do?</h3>
-        <p>I build things on the web, native apps for iPhone and Mac, and lately small devices that see and count. End-to-end &mdash; frontend, API, infrastructure when it matters. Recent work has spanned platforms that run across whole organisations, design systems other teams build on, and tools for working with photo and video at scale. The thread: complex domains made simple to use.</p>
-        <p class="entry__flow" aria-label="End-to-end: frontend, API, infrastructure">Frontend &rarr; API &rarr; Infra</p>
-      </article>
+  <section id="tools">
+    <h2>What are you working with?</h2>
+    <p>Lately: thinking about how the choices I make today will look in three years. Not "is this maintainable" but "is the paradigm still the right one for the problem".</p>
+    <p>Day to day, though: Angular and TypeScript on the front, NestJS and Postgres on the back, Azure or AWS depending on the project. Swift and SwiftUI for Apple apps, Python on the Raspberry Pis. Picked because they get out of the way.</p>
+  </section>
+</main>
 
-      <article class="fallback__item" data-answer="built">
-        <h3>Can I see something you've built?</h3>
-        <p>Most client work lives behind a login, so the things I can show are mostly my own. Each is written up properly on <a href="https://beazer.software/#work">beazer.software</a>:</p>
-        <ul class="entry__links">
-          <li><a href="https://beazer.software/work/nightjar">Nightjar</a> &mdash; a garden camera that names the animals passing through at night and sends each visit to your phone. Eleven days from first commit.</li>
-          <li><a href="https://beazer.software/work/footfall">Footfall</a> &mdash; a footpath counter that tells adults from children and never stores a picture of anyone. Seventeen days.</li>
-          <li><a href="https://beazer.software/work/working-tree">Working Tree</a> &mdash; Mac and iPhone apps that keep track of every codebase on every machine, and what each one needs.</li>
-          <li><a href="https://beazer.software/work/dosh">dosh</a> &mdash; a finance app for people running small UK companies. In daily use since the summer.</li>
-        </ul>
-      </article>
+<footer>
+  <p><a href="mailto:hi@davebeazer.dev">hi@davebeazer.dev</a> &middot; <a href="https://beazer.software">beazer.software</a></p>
+  <p>One page. No cookies, no tracking, no framework. Last updated 4 December 2026.</p>
+</footer>
 
-      <article class="fallback__item" data-answer="lead">
-        <h3>Have you led a team?</h3>
-        <p>Yes. For the last three and a half years I've been contractor and then platform lead on a family of more than thirty internal applications for a large sports organisation.</p>
-        <p>Most of that job was making thirty apps feel like one: shared pipelines, a UI library, one way of doing telemetry, and an upgrade playbook proved on one app before it went anywhere near the rest. The team is spread across Europe, so a lot of leading is reviewing carefully and leaving things clear for whoever picks them up next.</p>
-      </article>
-
-      <article class="fallback__item" data-answer="available">
-        <h3>Are you available?</h3>
-        <p>From <span data-live="quarter">Q3 2026</span>. No middlemen. Get in touch.</p>
-      </article>
-
-      <article class="fallback__item" data-answer="approach">
-        <h3>What does a first week look like?</h3>
-        <p>Trust gets built by the loop closing, not by the diagnosis. The goal in week one is to be useful fast &mdash; not to redesign everything from a position of confidence I haven't earned yet.</p>
-        <ol class="entry__steps">
-          <li>Read the codebase. Don't touch it.</li>
-          <li>Talk to the team &mdash; what's working, what hurts, what's about to break.</li>
-          <li>Find one small thing and ship it by Friday.</li>
-        </ol>
-        <p>From week two: ship things that actually matter.</p>
-      </article>
-
-      <article class="fallback__item" data-answer="care">
-        <h3>What do you care about?</h3>
-        <p>Software that doesn't get in the way of the people using it. Interfaces that feel right on a flaky phone with one bar of signal. Picking the boring tool when boring is correct, and recognising when it isn't. Teams that ship more than they polish.</p>
-      </article>
-
-      <article class="fallback__item" data-answer="why">
-        <h3>Why hire a contractor?</h3>
-        <p>Often you shouldn't. If you've got the bandwidth to bring someone permanent on properly, do that. A contractor makes sense when you have a real piece of work, a real deadline, and need someone who can land in week one and ship in week two. That's the only honest pitch.</p>
-      </article>
-
-      <article class="fallback__item" data-answer="tools">
-        <h3>What are you working with?</h3>
-        <p>Lately: thinking about how the choices I make today will look in three years. Not "is this maintainable" &mdash; "is the paradigm still the right one for the problem".</p>
-        <p>Day to day though: Angular and TypeScript on the front, NestJS and Postgres on the back, Azure or AWS depending on the project. Swift and SwiftUI for Apple apps, Python on the Raspberry Pis. Picked because they get out of the way.</p>
-        <ul class="chips" aria-label="Tools I use day to day">
-          <li class="chip">Angular</li>
-          <li class="chip">TypeScript</li>
-          <li class="chip">NestJS</li>
-          <li class="chip">Postgres</li>
-          <li class="chip">Prisma</li>
-          <li class="chip">Swift</li>
-          <li class="chip">SwiftUI</li>
-          <li class="chip">Python</li>
-          <li class="chip">Raspberry Pi</li>
-          <li class="chip">Azure</li>
-          <li class="chip">AWS</li>
-          <li class="chip">Git</li>
-        </ul>
-      </article>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <p class="footer__line">
-      <span class="footer__dot"></span>
-      Pre-curated answers. No LLM. Works without JavaScript.
-      <a href="https://beazer.software">The work lives at beazer.software</a>
-    </p>
-  </footer>
-
-  <script type="module" src="script.js?v=6"></script>
+<script>
+  // Keep "Available from" pointing at the next calendar quarter.
+  (function () {
+    var d = new Date(), q = Math.floor(d.getMonth() / 3) + 1;
+    var label = q === 4 ? 'Q1 ' + (d.getFullYear() + 1) : 'Q' + (q + 1) + ' ' + d.getFullYear();
+    var el = document.querySelector('[data-live="quarter"]');
+    if (el) el.textContent = label;
+  })();
+</script>
 </body>
 </html>

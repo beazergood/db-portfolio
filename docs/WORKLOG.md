@@ -7,6 +7,14 @@
 
 ## Current Status (2026-04-28)
 
+### 2026-12-04 — plain edition replaces the chat hero
+
+- Dave's call: the chat surface had dated (reads as a fake chatbot now everything has one) and hid
+  answers behind taps. The no-JS fallback was already the better page, so it became the page.
+- `static/` is now `index.html` + `styles.css`: system serif, browser-style links, light/dark from
+  the OS, no external requests. `script.js`, `chat-entry.js` and `answers.json` deleted.
+- Showcase work lives on beazer.software; this page is who, how, and how to reach him.
+
 ### 2026-12-04 — built + lead prompts, cross-link to beazer.software
 
 - Two new answers: `built` (links to the Nightjar, Footfall, Working Tree and dosh write-ups on

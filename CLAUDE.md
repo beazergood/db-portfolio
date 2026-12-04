@@ -8,10 +8,10 @@ Personal portfolio site for Dave Beazer — a contract software engineer. The si
 
 The project is mid-migration from Next.js + Strapi CMS to a **static no-framework site** (plain HTML, CSS, vanilla JS).
 
-- **`/static/`** — the new static site (active development)
-  - `index.html` — single-page portfolio, semantic HTML5, accessible
-  - `styles.css` — hand-written CSS, mobile-first, white/green/purple palette
-  - `script.js` — ~85 lines vanilla JS (smooth scroll, mobile nav, scroll animations)
+- **`/static/`** — the live site: one plain page (since 2026-12-04, replacing the chat hero)
+  - `index.html` — every answer on one page, semantic HTML, works without JavaScript
+  - `styles.css` — system serif, browser-style links, light/dark from the OS; no fonts or scripts load from elsewhere
+  - One inline script keeps the "Available from" quarter current. Keep it that small.
 - **`/src/`** — legacy Next.js site (kept for reference, will be removed)
 - **`/dwjb-api/`** — legacy Strapi CMS backend (no longer needed)
 - **`/public/`** — shared assets (images, SVGs) used by both old and new sites
